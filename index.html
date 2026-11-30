@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="NYU Financial Accounting 期末复习，20 个学习块、模拟考和错题本。">
+<meta name="description" content="NYU Financial Accounting 期末复习，20 个学习块、英文术语知识库、模拟考和错题本。">
 <title>Financial Accounting · 期末复习</title>
 <style>
 :root{color-scheme:light;--ink:#182820;--muted:#576760;--green:#20553d;--forest:#173f30;--lime:#dcf1ab;--paper:#f6f7f2;--white:#fff;--line:#dce4db;--red:#a92922;font-family:"Aptos","PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
@@ -17,6 +17,7 @@ details{border:1px solid var(--line);border-radius:9px;margin-top:14px;padding:1
 @media(max-width:620px){.shell{display:block}.sidebar{position:static;height:auto;padding:14px 16px;border-right:0;border-bottom:1px solid var(--line)}.brand{margin-bottom:13px}.sidefoot{display:none}nav{display:flex;gap:3px;overflow:auto}nav button{width:auto;padding:7px 8px;font-size:.86rem;gap:4px}nav span{display:none}main{padding:23px 15px 52px}.top{align-items:flex-start;flex-wrap:wrap;margin-bottom:18px}.hero{border-radius:14px}.rail,.cheat .errors{grid-template-columns:1fr}.card{padding:16px}.task{gap:7px}}
 @page{size:A4;margin:12mm}@media print{body{background:white;color:#000}.sidebar,.top,.toast,.no-print,main> :not(.cheat){display:none!important}.shell{display:block}main{padding:0;margin:0;max-width:none}.cheat{border:0;padding:0}.cheat .errors{gap:5px 16px}.cheat .errors li{font-size:9pt;line-height:1.2;padding:3px 0;break-inside:avoid;background:none}.cheat .errors p{margin-bottom:3px}.error-text{color:#a92922!important;print-color-adjust:exact}}
 .exam-part{padding-block:14px;border-top:1px solid var(--line)}.exam-part input[type=number]{width:72px;border:1px solid #b8cabc;border-radius:6px;padding:3px 5px}.exam-tables{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}.exam-tables table{width:100%;border-collapse:collapse;font-size:.89rem;text-align:left;align-self:start}.exam-tables caption{font-weight:700;text-align:left;margin-bottom:6px}.exam-tables th,.exam-tables td{padding:4px 5px;border-bottom:1px solid var(--line)}.exam-tables td{text-align:right}@media(max-width:620px){.exam-tables{grid-template-columns:1fr}}
+.filters{margin-bottom:16px}.filters p{margin-top:8px}.chapter h2{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px}.topic-card{margin-top:10px}.topic-card summary{display:list-item}.topic-zh{margin-left:8px;color:var(--muted);font-weight:500;font-size:.9rem}.topic-core{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.keyword-list{padding:0;list-style:none;display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}.keyword-list li{padding:2px 7px;border-radius:5px;background:#e8f0e3;color:var(--forest);font-size:.87rem;font-weight:650}.topic-check{display:block;margin-top:12px}.topic-check input{accent-color:var(--green)}.exercise-instruction{font-weight:650}
 </style>
 
 </head>
@@ -28,6 +29,7 @@ details{border:1px solid var(--line);border-radius:9px;margin-top:14px;padding:1
   <nav aria-label="复习导航">
     <button data-view="study" aria-pressed="true"><span aria-hidden="true">▣</span> 开始学习</button>
     <button data-view="plan" aria-pressed="false"><span aria-hidden="true">▤</span> 20 块计划</button>
+    <button data-view="topics" aria-pressed="false"><span aria-hidden="true">▥</span> 知识库</button>
     <button data-view="mock" aria-pressed="false"><span aria-hidden="true">◷</span> 模拟考</button>
     <button data-view="errors" aria-pressed="false"><span aria-hidden="true">✎</span> 错题本</button>
   </nav>
@@ -45,7 +47,7 @@ const lessons = [
  "从净利润（Net Income）出发，加回折旧（Depreciation），扣除出售收益（Gain on Sale）。经营性流动资产增加要减，经营性流动负债增加要加。",
  "Start with net income. Add back depreciation and subtract gains on asset sales. Subtract increases in operating current assets and add increases in operating current liabilities.",
  "Q5(i) 要逐行列调整。先判断项目类别，再用期末减期初判断余额方向。",
- "净利润 100，折旧 20，出售收益 5，应收由 30 升到 40，存货由 40 降到 36，应付账款由 20 升到 23。填空：CFO = 100 ___ 折旧 ___ 出售收益 ___ ΔA/R ___ ΔInventory ___ ΔA/P = ___。",
+ "净利润 100，折旧 20，出售收益 5，应收由 30 升到 40，存货由 40 降到 36，应付账款由 20 升到 23。填空：CFO = 100 ___ 折旧 ___ 出售收益 ___ 应收调整 ___ 存货调整 ___ 应付调整 = ___。在每个调整项填正负号和金额。",
  "CFO = 100 + 20 − 5 − 10 + 4 + 3 = 112。A/R 增加代表利润中有尚未收到的钱，存货减少加回，应付增加表示有部分采购款尚未支付。\nCash flow from operations is 112. Add depreciation, remove the gain, subtract the increase in receivables, and add the inventory decrease and payable increase."],
 ["直接法 · 客户、供应商与税","Direct Method","Q5(a)–(c) · Ch. 12","从权责发生数字倒推出实际收付款。",
  "Cedar 赊卖咖啡豆，有些款还在路上。采购原材料时，库存的变化告诉你进了多少货，应付的变化告诉你付了多少钱。税费也有一部分挂在应交税款里。",
@@ -235,8 +237,180 @@ const courseFiles = {
 
 "use strict";
 
+// Chapter, slide range, English name, Chinese name, terms, explanation, English rule, practice, answer.
+const topicBank = [
+["6","2–4","Revenue Recognition & Net Sales","收入确认与净销售额",
+"Revenue Recognition · Credit Sales · Sales Discounts · Sales Returns and Allowances · Contra-Revenue",
+"交货或完成服务并满足确认条件后记录 Revenue，可先借 Accounts Receivable。Net Sales 是 Gross Sales 减去营业收入的抵减项目。按课件口径，Credit Card Discounts、Sales Discounts 和 Sales Returns and Allowances 都作为 Contra-Revenue。2/10, n/30 表示 10 天内付有 2% 折扣，否则 30 天内付全额。",
+"Recognize revenue when earned. Deduct discounts, returns, and allowances from gross sales to obtain net sales.",
+"An invoice for $500 carries terms 2/10, n/30. The customer pays on day 8. Record the collection.",
+"Dr Cash $490; Dr Sales Discounts $10; Cr Accounts Receivable $500。客户在折扣期内付款，差额 $10 冲减收入。"],
+["6","21–30","Percentage of Receivables & Aging","应收百分比法与账龄分析",
+"Aging Schedule · Allowance for Doubtful Accounts · Unadjusted Credit Balance · Bad Debt Expense",
+"用 Aging Schedule 将 Accounts Receivable 按逾期时间分组，分别乘 Expected Loss Rate，再加总得到目标期末 Allowance。已存在的贷方余额要从目标额扣除。若调整前是借方余额，费用要再加上该借方金额。Percentage of Credit Sales 直接估算本期 Bad Debt Expense。",
+"An aging schedule estimates the required ending allowance. Bad debt expense is the adjustment from the unadjusted allowance to that target.",
+"Current A/R $8,000 at 1%; past-due A/R $2,000 at 8%. The allowance has a $30 debit balance. Find the required adjustment.",
+"Target allowance = $80 + $160 = $240 credit. Adjustment = $240 + $30 = $270。Dr Bad Debt Expense $270; Cr Allowance for Doubtful Accounts $270。"],
+["6","15–16、31、36","Recoveries & Receivables Analysis","坏账收回与应收分析",
+"Write-off · Recovery · Receivables Turnover · Average Collection Period",
+"核销后收到货款，先逆转相应金额的 Write-off，再记录收款。Receivables Turnover = Net Credit Sales ÷ Average Accounts Receivable；Average Collection Period = 365 ÷ Turnover。周转率下降可以提示回款变慢，还需结合信用政策和季节性。",
+"Reinstate a written-off receivable before recording its collection. Turnover measures how often the average receivables balance is collected during the period.",
+"A firm recovers $70 written off earlier. Net credit sales are $1,200 and average A/R is $200. Give the entries and collection period.",
+"Dr Accounts Receivable $70; Cr Allowance $70。再 Dr Cash $70; Cr Accounts Receivable $70。Turnover = 6 times，平均收款期 365 ÷ 6 ≈ 60.8 days。"],
+["7","2–13","Inventory Cost & Cost Flow Methods","存货成本与成本流转",
+"Raw Materials · Work in Process · Finished Goods · Freight-in · Specific Identification · Weighted-Average Cost",
+"制造业存货可分为 Raw Materials、Work in Process 和 Finished Goods。按课件，Freight-in 可计入存货成本。Specific Identification 跟踪实际售出单位的成本。定期 Weighted-Average Cost 用总成本除以总单位数，再用同一单位成本分配给 COGS 和 Ending Inventory。",
+"Specific identification traces actual unit costs. Periodic weighted-average applies one average cost to both sold and unsold units.",
+"Ten units cost $4 and ten cost $6. Eight units sell, including three $4 units. Compute COGS under specific identification and periodic weighted-average.",
+"Specific Identification = 3 × $4 + 5 × $6 = $42。Weighted-Average Cost = $100 ÷ 20 = $5 per unit；COGS = 8 × $5 = $40。"],
+["7","14–26","FIFO vs. LIFO & LIFO Reserve","成本上涨时的影响与 LIFO Reserve",
+"FIFO · LIFO · LIFO Reserve · Cost of Goods Sold · Gross Profit",
+"单位成本上涨、其余相同，FIFO 通常有更低的 COGS、更高的 Ending Inventory、Gross Profit 和税费。LIFO Reserve = FIFO Inventory − LIFO Inventory。FIFO COGS = LIFO COGS − 本期 LIFO Reserve 增量。",
+"With rising costs, FIFO typically reports lower COGS and higher ending inventory than LIFO. Subtract the increase in the LIFO reserve from LIFO COGS to obtain FIFO COGS.",
+"LIFO COGS is $410. The LIFO reserve rises from $25 to $37. Find FIFO COGS.",
+"Increase in LIFO Reserve = $12；FIFO COGS = $410 − $12 = $398。用 Reserve 的本期变化，别用全部期末余额。"],
+["7","27–35","Inventory Write-downs & Recording Systems","存货减记与两种盘存制",
+"Lower of Cost and Net Realizable Value · Inventory Write-down · Periodic Inventory · Perpetual Inventory",
+"题目指定成本与 NRV 孰低时，若 NRV 小于 Cost，减记差额。Periodic Inventory 期末通过盘点算 COGS；Perpetual Inventory 每次销售都同时记录收入和成本。FIFO 在两种系统下通常相同；LIFO 下销售时点和进货顺序可能改变结果。",
+"Write inventory down when the applicable NRV is below its cost. Perpetual systems record inventory and COGS with each sale.",
+"Under perpetual inventory, sell an item for $80 on account. It cost $50. Record both entries.",
+"Dr Accounts Receivable $80; Cr Sales Revenue $80。Dr Cost of Goods Sold $50; Cr Inventory $50。"],
+["7","36–38","Inventory Errors & Analysis","存货差错与周转指标",
+"Ending Inventory Overstatement · Inventory Turnover · Days in Inventory · Gross Profit Margin",
+"期末 Inventory 高估使本期 COGS 低估、Gross Profit 和 Net Income 高估。同一差错带入次年 Beginning Inventory 后，若次年期末存货正确，次年 COGS 高估，利润低估。Inventory Turnover = COGS ÷ Average Inventory；Days in Inventory = 365 ÷ Turnover；Gross Profit Margin = Gross Profit ÷ Net Sales。",
+"An ending inventory overstatement understates current COGS and reverses in the following year's COGS if the next ending inventory is correct.",
+"Year 1 ending inventory is overstated by $30. Year 2 ending inventory is correct. State the two pretax income effects.",
+"Year 1 Pretax Income overstated by $30；Year 2 Pretax Income understated by $30。"],
+["8","2–12","PP&E Cost & Capitalization","固定资产成本与资本化",
+"Property, Plant and Equipment · Capital Expenditure · Repairs and Maintenance · Capitalize · Expense",
+"购置 PP&E 时，把买价和使资产达到可使用状态的必要支出计入成本。日常 Repairs and Maintenance 当期 Expense；延长有用寿命或增加能力的重大改造一般 Capitalize。Land 通常不计折旧。把日常维修误资本化会使当期资产和利润偏高。",
+"Capitalize acquisition and preparation costs and qualifying improvements. Expense routine repairs and maintenance.",
+"A machine costs $40,000, installation costs $2,000, and routine servicing later costs $500. What is capitalized?",
+"Capitalize $42,000 as Equipment；expense $500 as Repairs and Maintenance Expense。"],
+["8","23–30","Impairment & Retirement","资产减值与报废",
+"Asset Impairment · Recoverability Test · Fair Value · Net Book Value · Retirement",
+"按课件长寿命资产模型，可收回性测试未通过时，将资产减记至 Fair Value，确认 Impairment Loss。出售或报废前补记到处置日的 Depreciation，再冲掉原始成本和 Accumulated Depreciation。无处置收入时，剩余 Net Book Value 通常形成 Loss on Disposal。",
+"After a held-and-used asset fails recoverability, write it down to fair value. At retirement, remove its cost and accumulated depreciation.",
+"Book value is $80, expected undiscounted cash flows are $65, and fair value is $50. Find the impairment loss.",
+"Recoverability test fails ($65 < $80)；Impairment Loss = $80 − $50 = $30。把 $65 用作测试，$50 用作计量。"],
+["8","31–39","Natural Resources, Intangibles & Valuation","自然资源、无形资产及估值",
+"Depletion · Amortization · Intangible Asset · Goodwill · Market Capitalization · Enterprise Value",
+"Natural Resources 通过 Depletion 分配成本；有限寿命 Intangible Assets 通过 Amortization 分配成本。Goodwill 在企业收购中确认，简化为收购价减可辨认净资产的 Fair Value。Market Capitalization = Share Price × Shares Outstanding；课件的 Enterprise Value = Market Capitalization + Total Debt − Cash。",
+"Deplete natural resources and amortize finite-lived intangibles. Goodwill is the acquisition premium over identifiable net assets at fair value.",
+"The price for a business is $800 and fair value of its identifiable net assets is $620. In a separate valuation, market cap is $500, debt $80 and cash $30.",
+"Goodwill = $180；Enterprise Value = $500 + $80 − $30 = $550。"],
+["8","40–41","ROA & Its Drivers","资产回报率及分解",
+"Return on Assets · Net Profit Margin · Asset Turnover · Average Total Assets",
+"ROA = Net Income ÷ Average Total Assets。拆为 Net Profit Margin × Asset Turnover，其中 Net Profit Margin = Net Income ÷ Net Sales，Asset Turnover = Net Sales ÷ Average Total Assets。",
+"Return on assets equals profit margin times asset turnover. Use average total assets in the denominator.",
+"Net income is $30, net sales $300, and average assets $200. Compute both drivers and ROA.",
+"Net Profit Margin = 10%；Asset Turnover = 1.5×；ROA = 15%。"],
+["9","2–6、18","Current Liabilities & Liquidity","流动负债与流动性",
+"Accounts Payable · Accrued Liabilities · Deferred Revenue · Current Portion of Long-Term Debt · Working Capital · Current Ratio",
+"短期义务包括 Accounts Payable、Accrued Liabilities、Deferred Revenue 和 Current Portion of Long-Term Debt。先收到客户定金时贷 Deferred Revenue，履约后转入 Revenue。Working Capital = Current Assets − Current Liabilities，Current Ratio = Current Assets ÷ Current Liabilities。",
+"Unearned customer deposits are liabilities until performance. Working capital is a dollar amount; the current ratio is a multiple.",
+"Current assets are $180 and current liabilities are $120. Record a new $20 cash deposit for services to be performed next month.",
+"Dr Cash $20; Cr Deferred Revenue $20。Working Capital 仍为 $60，Current Ratio 由 1.50 降至 $200 ÷ $140 ≈ 1.43。"],
+["9","7–9","Notes Payable & Interest Accrual","应付票据与利息应计",
+"Notes Payable · Principal · Interest Expense · Interest Payable · Maturity Date",
+"签票据借款借 Cash、贷 Notes Payable。跨年要依据利息发生期间计提 Interest Expense 与 Interest Payable。到期付款时分别冲本金、前期应付利息，并确认本期剩余 Interest Expense。",
+"Simple interest equals principal × annual rate × fraction of a year. Recognize interest in the period it accrues.",
+"A $1,200, six-month note at 8% was issued Oct. 1. Give year-end accrued interest on Dec. 31 and total interest at maturity.",
+"Interest Accrued = $1,200 × 8% × 3/12 = $24；Dr Interest Expense $24; Cr Interest Payable $24。Total Interest at Maturity = $48。"],
+["9","10–17","Contingencies & Warranties","或有事项与保修负债",
+"Contingent Liability · Probable · Reasonably Possible · Remote · Warranty Liability · Contingent Gain",
+"潜在损失既 Probable 又可 Reasonably Estimate 时确认负债。合理可能但未达到入账条件的重大损失一般披露。Remote 案例通常无需确认或披露。预计保修成本与销售同期确认，实际履行保修冲减 Warranty Liability。Contingent Gain 通常在实现前不确认。",
+"Accrue a probable and reasonably estimable loss. Record estimated warranty expense at sale and charge later claims against the liability.",
+"Sales are $10,000; expected warranty costs are 3%. Actual repairs later cost $110. Record both events.",
+"估计时 Dr Warranty Expense $300; Cr Warranty Liability $300。支付时 Dr Warranty Liability $110; Cr Cash $110。Warranty Liability 剩 $190。"],
+["11","2–14","Share Capital & Share Counts","股份类别与股数关系",
+"Common Stock · Preferred Stock · Par Value · APIC · Authorized Shares · Issued Shares · Outstanding Shares · IPO",
+"Authorized Shares 是章程许可上限。Issued Shares 是已发行数，Outstanding Shares = Issued Shares − Treasury Shares。Preferred Stock 通常优先获得股利和清算分配，普通股通常有表决权。IPO 是首次向公众出售股票。",
+"Authorized shares set the ceiling. Issued shares include shares later repurchased and held in treasury. Subtract treasury shares to find shares outstanding.",
+"Authorized 40,000; issued 12,000; treasury 700. How many remain unissued and outstanding?",
+"Unissued Shares = 40,000 − 12,000 = 28,000；Outstanding Shares = 12,000 − 700 = 11,300。"],
+["11","19–25","Cash & Preferred Dividends","现金股利与优先股股利",
+"Declaration Date · Record Date · Payment Date · Dividends Payable · Cumulative Preferred Stock · Dividends in Arrears",
+"Declaration Date 确认 Dividends Payable；Record Date 不做分录；Payment Date 支付并冲减应付款。累积优先股先分往期欠发的 Dividends in Arrears 和本期优先股股利，余款分给普通股。未宣告的累计欠发股利通常披露，未形成应付款。",
+"Declare, record, then pay cash dividends. Allocate cumulative preferred arrears and current preferred dividends before allocating dividends to common stock.",
+"500 cumulative preferred shares, $100 par, 6% rate, one year in arrears. This year $8,000 cash dividends are declared. Split the distribution.",
+"Annual Preferred Dividend = 500 × $100 × 6% = $3,000。Preferred receives $6,000；Common receives $2,000。"],
+["11","26–30","Stock Dividends, Splits & Equity Ratios","股票股利、拆股与权益指标",
+"Small Stock Dividend · Large Stock Dividend · Stock Split · Earnings per Share · P/E Ratio · Return on Equity",
+"小额 Stock Dividend 通常按 Fair Value 从 Retained Earnings 转出，大额通常按 Par Value。拆股按比例增加股数、降低每股面值，通常无需分录。Basic EPS = (Net Income − Preferred Dividends) ÷ Weighted-Average Common Shares Outstanding；P/E = Market Price per Share ÷ EPS；ROE 常用净利润除以平均股东权益。",
+"Stock dividends reallocate equity. Stock splits change share count and per-share par without changing total equity. EPS uses weighted-average shares.",
+"Net income is $100, preferred dividends $10, and weighted-average common shares 30. Market price is $45. Find EPS and P/E.",
+"Basic EPS = ($100 − $10) ÷ 30 = $3；P/E Ratio = $45 ÷ $3 = 15×。课件第 30 页 ROE 的分母与 EPS 分母混排，复习时用金额口径的平均权益。"],
+["12","2–10","Operating, Investing & Financing Classification","现金流三类活动归类",
+"Cash Flows from Operating Activities · Investing Activities · Financing Activities · Noncash Investing and Financing",
+"按课程口径，客户回款、付供应商、付息、缴税、收到利息与股利归 CFO；买卖长期资产和对外放款/收回本金归 CFI；发行或回购股票、借款与还本、支付股利归 CFF。以股票换设备等重大非现金事项单独披露。",
+"Classify the cash event itself. Cash interest paid and cash dividends received belong to operating activities in the course convention.",
+"Classify cash dividends received, principal repaid to a bank, cash proceeds from selling land, and equipment acquired in exchange for stock.",
+"Dividends received → Operating；Debt principal repaid → Financing；Land sale proceeds → Investing；Equipment for stock → Noncash disclosure。"],
+["12","15–28、39–45","Cash Flow Adjustments & Prepaids","间接法调整与预付款",
+"Depreciation and Amortization · Gain or Loss on Sale · Prepaid Expense · Working Capital Adjustments",
+"间接法从 Net Income 出发，加回 Depreciation and Amortization 与资产出售损失，扣除出售收益。增加的经营性 Prepaid Expense 从 CFO 中扣除。直接法 Cash Paid for Rent = Rent Expense + Ending Prepaid Rent − Beginning Prepaid Rent。",
+"Add back noncash depreciation and disposal losses; subtract disposal gains. An increase in a prepaid asset means cash paid exceeded expense recognized.",
+"Rent expense is $24, and prepaid rent rises from $5 to $9. Find direct-method cash paid and the indirect adjustment.",
+"Cash Paid for Rent = $24 + $4 = $28；Indirect Method 下从 Net Income 扣 $4。"],
+["12","29–45","Financial Statement Rollforwards","现金流账户贯通",
+"Comparative Balance Sheets · Rollforward · Land Sale Proceeds · Debt Principal · Dividend Payments · Cash Reconciliation",
+"先看 Comparative Balance Sheets、Income Statement 和 Additional Information。设期初余额 + 增加 − 减少 = 期末余额，再用损益倒推出实际现金。Land 无折旧；设备要处理 Accumulated Depreciation。Notes Payable 的净增加可以同时包含新借款和还本，不能直接当作借款额。",
+"Use rollforwards to separate cash changes, noncash changes, borrowing, repayment and sale proceeds. Reconcile CFO + CFI + CFF to the change in cash.",
+"Beginning land $60, purchases $50, ending land $90, gain on sale $5. No noncash changes. Compute cash proceeds.",
+"Book Value of Land Sold = $60 + $50 − $90 = $20；Cash Proceeds = $20 + $5 = $25；Net CFI from land = −$25。"],
+["12","46–51","Cash Flow Patterns & Ratios","现金流模式与指标",
+"Product Life Cycle · Quality of Earnings Ratio · Free Cash Flow · Capital Expenditures",
+"结合 Introduction、Growth、Maturity、Decline 判断 CFO、CFI、CFF 的组合，符号本身不足以证明好坏。Quality of Earnings Ratio = CFO ÷ Net Income。此课件的 Free Cash Flow 口径是 CFO − Dividends − Capital Expenditures。",
+"Interpret cash flow patterns in context. Use the course definition of free cash flow, which subtracts both dividends and capital expenditures from CFO.",
+"CFO is $120, net income $100, capex $45, and cash dividends $15. Compute both metrics.",
+"Quality of Earnings Ratio = 1.2×；Free Cash Flow（课件口径）= $120 − $45 − $15 = $60。"]
+];
+
+const chapterTitles = {
+  "6":"Sales Revenue, Receivables and Cash", "7":"Inventory and Cost of Goods Sold",
+  "8":"Property, Plant and Equipment", "9":"Current Liabilities",
+  "11":"Stockholders’ Equity", "12":"Statement of Cash Flows"
+};
+
+const exerciseEnglish = [
+  "Reconcile net income to net cash provided by operating activities. Show the sign and amount of each adjustment.",
+  "Compute collections from customers, inventory purchases, payments to suppliers, and cash taxes paid.",
+  "Compute wages paid, interest paid, and cash dividends paid. Classify the dividend payment by cash flow activity.",
+  "Find the book value of equipment sold, the cash proceeds, and the net cash flow from investing activities.",
+  "Compute write-offs, customer collections, and ending net accounts receivable using account rollforwards.",
+  "Calculate the bad debt estimate rate, compare it with the industry rate, and compute direct write-off expense. Identify one additional piece of evidence.",
+  "Compute cost of goods available for sale, FIFO cost of goods sold, and ending inventory under periodic LIFO.",
+  "Compute pretax income, net income before the write-down, and the inventory write-down.",
+  "Compute debt principal repaid, cash flow from financing activities, and ending cash.",
+  "Compute straight-line and units-of-production depreciation. Record the straight-line depreciation entry.",
+  "Compute the double-declining balance rate, first- and second-year depreciation, and the second-year beginning and ending book values.",
+  "Compute book value and the gain or loss, record the disposal, and calculate the revised annual depreciation in the separate estimate-change scenario.",
+  "Record the common stock issuance and treasury stock repurchase under the cost method.",
+  "Record both treasury stock reissuances. Compute ending treasury shares, outstanding shares, and APIC–Treasury Stock."
+];
+
+const lessonKeywords = [
+  "Indirect Method · Net Income · Net Cash Provided by Operating Activities (CFO) · Depreciation · Gain on Sale · Accounts Receivable (A/R) · Inventory · Accounts Payable (A/P)",
+  "Direct Method · Cash Collections from Customers · Cash Paid to Suppliers · Inventory Purchases · Cost of Goods Sold (COGS) · Income Taxes Payable",
+  "Wages Paid · Wages Payable · Interest Expense · Interest Payable · Dividends Paid · Dividends Payable · Retained Earnings",
+  "Investing Activities (CFI) · Net Property, Plant and Equipment (PP&E) · Book Value · Cash Proceeds · Gain or Loss on Sale · Loan Principal",
+  "Accounts Receivable · Allowance for Doubtful Accounts · Net Accounts Receivable · Bad Debt Expense · Write-off · T-account",
+  "Percentage of Credit Sales · Bad Debt Expense · Direct Write-off Method · Industry Benchmark · Credit Policy",
+  "Periodic Inventory · Weighted-Average Cost · Cost of Goods Available for Sale · FIFO · LIFO · Ending Inventory",
+  "Gross Profit · Pretax Income · Income Tax Expense · Net Income · Net Realizable Value (NRV) · Write-down",
+  "Financing Activities (CFF) · Notes Payable · Principal Repaid · Common Stock Issuance · Cash Dividends · Cash Reconciliation",
+  "Straight-Line Depreciation · Units-of-Production Depreciation · Depreciation Expense · Accumulated Depreciation · Residual Value",
+  "Double-Declining Balance (DDB) · Beginning Book Value · Depreciation Rate · Ending Book Value · Residual Value",
+  "Asset Disposal · Accumulated Depreciation · Gain or Loss on Disposal · Change in Estimate · Prospective Treatment",
+  "Common Stock · Stock Issuance · Par Value · Additional Paid-in Capital (APIC) · Treasury Stock · Cost Method",
+  "Treasury Stock Reissuance · APIC–Treasury Stock · Retained Earnings · Issued Shares · Outstanding Shares"
+];
+
+"use strict";
+
 const storageKey = "nyu-fa-final-fall26-v1";
-const blankState = {done: [], drafts: {}, ratings: {}, notes: [], exam: {}, examScores: {}, selected: [], order: "", deadline: null, submitted: false};
+const blankState = {done: [], drafts: {}, ratings: {}, notes: [], exam: {}, examScores: {}, selected: [], topicDone: [], order: "", deadline: null, submitted: false};
 let storageOK = true;
 let state;
 try {
@@ -297,7 +471,11 @@ function header(title, subtitle) {
 function progressCard() {
   return `<section class="card"><h2>学习进度</h2><div class="count">${state.done.length} / 20</div>
     <progress class="progress" aria-label="已完成学习块" max="20" value="${state.done.length}"></progress>
-    <button type="button" class="btn alt" data-view="plan">查看完整计划</button></section>`;
+    <div class="row"><button type="button" class="btn alt" data-view="plan">查看完整计划</button><button type="button" class="btn alt" data-view="topics">查阅知识库</button></div></section>`;
+}
+
+function keywordList(terms) {
+  return `<ul class="keyword-list" aria-label="English keywords">${terms.split(" · ").map(term => '<li lang="en">' + esc(term) + '</li>').join("")}</ul>`;
 }
 
 function quiz(index, id) {
@@ -319,9 +497,9 @@ function studyView() {
   let material = "";
   if (hasLesson) {
     const [, , , , story, rule, englishRule, exam, prompt, answer] = lessons[active];
-    material = `<section class="card"><h2>跟着故事学</h2><p class="story">${esc(story)}</p><p class="formula">${esc(rule)}</p>
+    material = `<section class="card"><h2>跟着故事学</h2>${keywordList(lessonKeywords[active])}<p class="story">${esc(story)}</p><p class="formula">${esc(rule)}</p>
     <p lang="en">${esc(englishRule)}</p><div class="exam"><strong>样卷考点 · ${esc(ref.split(" · ")[0])}</strong><div>${esc(exam)}</div></div></section>
-    <section class="card" id="practice"><h2>闭卷默写</h2><p class="practice">${esc(prompt)}</p>
+    <section class="card" id="practice"><h2>闭卷默写</h2><p class="exercise-instruction" lang="en">${esc(exerciseEnglish[active])}</p><p class="practice">${esc(prompt)}</p>
     <label class="field">我的作答 <textarea data-draft="${active}" placeholder="在这里写公式、计算过程或分录">${esc(state.drafts[active])}</textarea></label>
     <details><summary>展开中英文参考答案</summary><p class="answer">${esc(answer)}</p>
     <div class="row"><label>掌握分 <select data-rating="${active}" aria-label="本块掌握分"><option value="">未评分</option>${["0 · 未答","1 · 思路待修正","2 · 有小错或遗漏","3 · 正确且完整"].map((label, index) => `<option value="${index}" ${Number(state.ratings[active]) === index ? "selected" : ""}>${label}</option>`).join("")}</select></label>
@@ -336,7 +514,7 @@ function studyView() {
   const continueIndex = nextIndex();
   return header("期末复习","12 月 7 日考试 · Q5 必答，Q1–Q4 四选三") +
   `<section class="hero"><p class="eyebrow">${active === continueIndex ? "现在只做这一块" : "当前学习块"} · 第 ${active + 1} / 20 块 · ${minutes(active)} 分钟</p>
-    <h2>${esc(title)}</h2><p class="en" lang="en">${esc(english)}</p><p class="goal">${esc(goal)}</p>
+    <h2 lang="en">${esc(english)}</h2><p class="en">${esc(title)}</p><p class="goal">${esc(goal)}</p>
     <div class="row">${hasLesson ? '<button class="btn" data-jump="practice">开始默写</button>' : ""}
     <button class="btn ${hasLesson ? "alt" : ""}" data-done="${active}">${complete ? "标记未完成" : "标记完成"}</button>
     ${continueIndex >= 0 && active !== continueIndex ? '<button class="btn alt" data-resume>继续下一块</button>' : ""}</div></section>
@@ -350,7 +528,7 @@ function planView() {
   const schedule = days.map(([date, weekday, count]) => {
     const rows = units.slice(index, index + count).map(([title, english], offset) => {
       const i = index + offset;
-      return `<div class="task"><div><button data-lesson="${i}">${i + 1}. ${esc(title)}</button><small lang="en">${esc(english)} · ${minutes(i)} 分钟</small></div>
+      return `<div class="task"><div><button data-lesson="${i}">${i + 1}. <span lang="en">${esc(english)}</span></button><small>${esc(title)} · ${minutes(i)} 分钟</small></div>
       <label><input type="checkbox" data-plan-done="${i}" aria-label="${esc(title)}已完成" ${state.done.includes(i) ? "checked" : ""}> 完成</label></div>`;
     }).join("");
     const total = Array.from({length:count}, (_, offset) => minutes(index + offset)).reduce((sum, value) => sum + value, 0);
@@ -359,6 +537,39 @@ function planView() {
   }).join("");
   return header("20 块计划","点开任意一块就能学习，也可以在这里直接更新完成状态。") +
     `<div class="layout"><div class="schedule">${schedule}</div><aside class="rail stack">${progressCard()}</aside></div>`;
+}
+
+function topicsView() {
+  const sections = Object.entries(chapterTitles).map(([chapter, title]) => {
+    const core = lessons.flatMap((lesson, index) => {
+      const [zh, en, ref] = lesson;
+      if (!ref.endsWith("Ch. " + chapter)) return [];
+      return [`<div class="topic-card topic-core" data-topic-search="${esc(en + " " + zh + " " + lessonKeywords[index] + " " + lesson[5])}">
+        <button type="button" class="btn alt" data-lesson="${index}"><span lang="en">${esc(en)}</span> · ${esc(zh)}</button>
+        <small class="muted">${esc(ref)} · 样卷学习块</small></div>`];
+    });
+    const cards = topicBank.flatMap((topic, index) => {
+      const [number, slides, en, zh, terms, explanation, english, question, answer] = topic;
+      if (number !== chapter) return [];
+      return [`<details class="topic-card" data-topic-search="${esc(en + " " + zh + " " + terms + " " + explanation)}">
+        <summary><span lang="en">${esc(en)}</span><span class="topic-zh">${esc(zh)}</span></summary>
+        <p class="muted small">课件第 ${esc(slides)} 页 · ${esc(courseFiles["Ch. " + chapter])}</p>
+        ${keywordList(terms)}
+        <p>${esc(explanation)}</p><p lang="en" class="formula">${esc(english)}</p>
+        <h3>Quick Check · 随堂练习</h3><p lang="en">${esc(question)}</p>
+        <label class="field">我的作答<textarea data-draft="topic-${index}">${esc(state.drafts["topic-" + index])}</textarea></label>
+        <details><summary>查看答案</summary><p>${esc(answer)}</p><button type="button" class="btn alt" data-error-topic="${index}">记录错点</button></details>
+        <label class="topic-check"><input type="checkbox" data-topic-done="${index}" ${state.topicDone.includes(index) ? 'checked' : ''}> 已学完</label>
+      </details>`];
+    });
+    return `<section class="card chapter" data-chapter><h2><span class="tag">Ch. ${chapter}</span> <span lang="en">${esc(title)}</span></h2>
+      ${chapter === "9" ? '<p class="muted small">课件补充，样卷没有单独考这一章。课件标明排除 LO 9-6、9-7、9-8。</p>' : ""}
+      ${core.join("")}${cards.join("")}</section>`;
+  }).join("");
+  return header("知识库","按课件章节补全知识点。英文关键词可直接搜索，每个补充主题都配有练习。") +
+    `<section class="card filters"><label class="field">查找关键词<input type="search" data-topic-filter placeholder="例如 LIFO Reserve、Warranty、股利"></label>
+    <p class="muted small">样卷仍是刷题主线。课件补充帮助查漏补缺，样卷未出现的主题暂无独立考试权重。</p></section>
+    <p class="card" id="topic-empty" hidden>没有找到这个关键词，试试英文简称或中文术语。</p><div class="stack">${sections}</div>`;
 }
 
 function examTable(title, columns, records) {
@@ -430,7 +641,7 @@ function cheatView() {
     </section>`;
 }
 
-const renderers = {study:studyView, plan:planView, mock:mockView, errors:errorView, cheat:cheatView};
+const renderers = {study:studyView, plan:planView, topics:topicsView, mock:mockView, errors:errorView, cheat:cheatView};
 
 function render(focus = false) {
   root.innerHTML = renderers[view]();
@@ -495,6 +706,11 @@ document.addEventListener("click", event => {
     const choice = button.form.dataset.checkedChoice;
     startNote(lessons[index][0], question + "\n我选了 " + options[Number(choice)], options[correct] + "。 " + explanation);
   }
+  if (data.errorTopic !== undefined) {
+    const index = Number(data.errorTopic);
+    const topic = topicBank[index];
+    startNote(topic[2] + " · Ch. " + topic[0], state.drafts["topic-" + index] || "", "");
+  }
   if (data.errorExam) {
     const [index, part] = data.errorExam.split("-").map(Number);
     startNote(`模拟 Q${index + 1}(${String.fromCharCode(97 + part)}) · ${mockExam[index][1]}`, state.exam[data.errorExam] || "", "");
@@ -524,6 +740,22 @@ document.addEventListener("click", event => {
 document.addEventListener("input", event => {
   const element = event.target;
   const data = element.dataset;
+  if (data.topicFilter !== undefined) {
+    const query = element.value.toLowerCase().trim().split(/\s+/);
+    let matches = 0;
+    root.querySelectorAll("[data-chapter]").forEach(chapter => {
+      let count = 0;
+      chapter.querySelectorAll("[data-topic-search]").forEach(card => {
+        const searchable = (card.dataset.topicSearch + " " + chapter.querySelector("h2").textContent).toLowerCase();
+        card.hidden = !query.every(word => searchable.includes(word));
+        if (!card.hidden) count += 1;
+      });
+      chapter.hidden = count === 0;
+      matches += count;
+    });
+    document.getElementById("topic-empty").hidden = matches !== 0;
+    return;
+  }
   if (data.draft !== undefined) state.drafts[data.draft] = element.value;
   else if (data.exam) state.exam[data.exam] = element.value;
   else if (data.order !== undefined) state.order = element.value;
@@ -538,6 +770,11 @@ document.addEventListener("input", event => {
 document.addEventListener("change", event => {
   const element = event.target;
   const data = element.dataset;
+  if (data.topicDone !== undefined) {
+    const index = Number(data.topicDone);
+    state.topicDone = element.checked ? [...new Set([...state.topicDone, index])] : state.topicDone.filter(item => item !== index);
+    save();
+  }
   if (data.planDone !== undefined) {
     const index = Number(data.planDone);
     toggleDone(index);
