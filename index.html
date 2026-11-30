@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="NYU Financial Accounting 期末复习，20 个学习块、模拟考和错题本。">
+<title>Financial Accounting · 期末复习</title>
+<style>
+:root{color-scheme:light;--ink:#182820;--muted:#576760;--green:#20553d;--forest:#173f30;--lime:#dcf1ab;--paper:#f6f7f2;--white:#fff;--line:#dce4db;--red:#a92922;font-family:"Aptos","PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+*{box-sizing:border-box}body{margin:0}button,input,textarea,select{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #317b59;outline-offset:3px}button:disabled{opacity:.5;cursor:default}[hidden]{display:none!important}
+.shell{display:grid;grid-template-columns:236px minmax(0,1fr);min-height:100vh}.sidebar{background:#eef2e9;border-right:1px solid var(--line);padding:32px 20px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:10px;margin-bottom:44px}.mark{background:var(--forest);color:var(--lime);font-weight:800;flex:none;display:grid;place-items:center;border-radius:11px;width:42px;height:42px;letter-spacing:-.04em}.brand strong{font-size:.94rem;display:block;line-height:1.2}.brand small,.sidefoot small{color:var(--muted);display:block;margin-top:3px;font-size:.8rem}.sidefoot{margin-top:auto;border-top:1px solid var(--line);padding-top:15px}.sidefoot span,.sidefoot strong{display:block}.sidefoot strong{color:var(--green);font-size:.88rem}
+nav{display:grid;gap:7px}nav button{width:100%;display:flex;align-items:center;gap:11px;text-align:left;color:var(--muted);border:0;border-radius:10px;background:none;padding:11px 13px;font-weight:650;white-space:nowrap}nav span{font-size:1.1em;width:1.15em;text-align:center}nav button:hover{background:#e2e9dd}nav button[aria-pressed=true]{background:#dbe9d8;color:var(--forest)}
+main{width:100%;max-width:1170px;padding:44px clamp(26px,5vw,72px) 72px;margin-inline:auto;min-width:0}main:focus{outline:none}.skip{position:fixed;left:12px;top:8px;transform:translateY(-160%);z-index:5;background:white;padding:10px}.skip:focus{transform:none}.top{display:flex;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:28px}.eyebrow{font-size:.83rem;font-weight:750;letter-spacing:.06em;color:var(--green);margin:0 0 7px}.top h1,.hero h2{line-height:1.13;margin:0;letter-spacing:-.045em;font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif}.top h1{font-size:clamp(2.2rem,5vw,3.35rem)}.sub,.muted{color:var(--muted)}.sub{margin:8px 0 0}.top .btn{flex-shrink:0}
+.hero{padding:clamp(24px,4vw,41px);border-radius:20px;background:var(--forest);color:white;position:relative;overflow:hidden;margin-bottom:26px}.hero:after{content:"";border:1px solid #a9c58e55;border-radius:50%;width:250px;height:250px;position:absolute;right:-70px;top:-115px;box-shadow:0 0 0 24px #a9c58e17,0 0 0 49px #a9c58e13;pointer-events:none}.hero h2{font-size:clamp(1.9rem,4vw,2.75rem);position:relative;z-index:1}.hero .eyebrow,.hero .en{color:#d4e7b9}.hero .en{margin:6px 0 17px}.hero p:last-child{margin-bottom:0}.hero .row{position:relative;z-index:1}.hero .btn{background:var(--lime);color:#203922;border-color:var(--lime)}.hero .btn.alt{background:transparent;color:#f0f6e8;border-color:#9ab3a0}.hero .btn:hover{background:white;color:var(--ink)}.hero .goal{max-width:62ch}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,30%);gap:20px;align-items:start}.stack{display:grid;gap:18px}.card{background:var(--white);border:1px solid var(--line);border-radius:15px;padding:22px;min-width:0}.card h2,.card h3{margin:0 0 12px;line-height:1.35}.card p{margin:0 0 12px}.card p:last-child{margin-bottom:0}.card .small{font-size:.87rem}.story{padding-left:15px;border-left:3px solid #86b59a}.formula{background:#edf4eb;padding:12px 14px;border-radius:8px;font-weight:650;overflow-wrap:anywhere}.term{margin:10px 0 0;color:var(--muted)}.exam{background:#f0f3e4;border:1px solid #e1e8d6;border-radius:8px;padding:12px 14px;margin-top:16px}.tag{font-size:.85rem;display:inline-block;padding:2px 8px;color:var(--green);background:#edf3e9;border-radius:5px;font-weight:650}.progress{width:100%;height:8px;accent-color:#44794e;margin-block:4px 12px}.count{font:700 2.05rem Georgia,serif;letter-spacing:-.05em}.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.btn{background:var(--forest);color:white;border:1px solid var(--forest);border-radius:8px;padding:8px 13px;font-weight:650;text-align:center}.btn:hover{background:#2b684b}.btn.alt{background:white;color:var(--forest);border-color:#cbd8cc}.btn.alt:hover{background:#eff5ec}.btn.danger{color:var(--red)}.actionbar{margin-top:14px}
+details{border:1px solid var(--line);border-radius:9px;margin-top:14px;padding:10px 13px;background:#fafcf8}summary{cursor:pointer;color:var(--green);font-weight:650}details[open] summary{margin-bottom:9px}.answer{white-space:pre-line}.fields{display:grid;gap:12px}.field{display:grid;gap:5px;font-weight:650}.field input,.field textarea,.field select{width:100%;border:1px solid #b8cabc;border-radius:8px;background:white;padding:8px 10px;color:var(--ink);font-weight:400}.field textarea{min-height:94px;resize:vertical}.response{color:var(--green);font-weight:650;margin-top:10px}.response.wrong,.error-text{color:var(--red)}.practice{white-space:pre-line}.checkset{margin:0 0 14px;padding:0;border:none}.checkset legend{font-weight:700;margin-bottom:6px}.checkset label{display:flex;align-items:baseline;gap:6px;margin:6px 0}.checkset input{accent-color:var(--green)}.schedule{display:grid;gap:14px}.day h2{font-size:1.1rem;margin:0}.day .row:first-child{margin-bottom:8px}.task{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}.task button[data-lesson]{border:0;background:none;color:var(--forest);font-weight:700;text-align:left;padding:5px 0}.task button[data-lesson]:hover{text-decoration:underline}.task label{color:var(--muted);font-size:.9rem;display:flex;align-items:center;gap:5px}.task input{width:16px;height:16px;accent-color:var(--green)}.task small{display:block;color:var(--muted);font-size:.85rem}.clock{font-size:1.6rem;font-weight:750;font-variant-numeric:tabular-nums}.errors{list-style:none;padding:0;display:grid;gap:12px;margin:16px 0 0}.errors li{background:#f7f9f4;border-radius:8px;padding:12px}.errors strong{display:block}.errors p{white-space:pre-wrap;overflow-wrap:anywhere}.toast{position:fixed;bottom:18px;right:20px;z-index:4;padding:10px 16px;border-radius:8px;background:var(--forest);color:white;box-shadow:0 3px 15px #142a2040}.cheat .errors{grid-template-columns:repeat(2,minmax(0,1fr))}.cheat h3{font-size:1.1rem}
+@media(max-width:850px){.shell{grid-template-columns:180px minmax(0,1fr)}.sidebar{padding-inline:14px}.brand strong{font-size:.85rem}.layout{grid-template-columns:1fr}.rail{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.shell{display:block}.sidebar{position:static;height:auto;padding:14px 16px;border-right:0;border-bottom:1px solid var(--line)}.brand{margin-bottom:13px}.sidefoot{display:none}nav{display:flex;gap:3px;overflow:auto}nav button{width:auto;padding:7px 8px;font-size:.86rem;gap:4px}nav span{display:none}main{padding:23px 15px 52px}.top{align-items:flex-start;flex-wrap:wrap;margin-bottom:18px}.hero{border-radius:14px}.rail,.cheat .errors{grid-template-columns:1fr}.card{padding:16px}.task{gap:7px}}
+@page{size:A4;margin:12mm}@media print{body{background:white;color:#000}.sidebar,.top,.toast,.no-print,main> :not(.cheat){display:none!important}.shell{display:block}main{padding:0;margin:0;max-width:none}.cheat{border:0;padding:0}.cheat .errors{gap:5px 16px}.cheat .errors li{font-size:9pt;line-height:1.2;padding:3px 0;break-inside:avoid;background:none}.cheat .errors p{margin-bottom:3px}.error-text{color:#a92922!important;print-color-adjust:exact}}
+.exam-part{padding-block:14px;border-top:1px solid var(--line)}.exam-part input[type=number]{width:72px;border:1px solid #b8cabc;border-radius:6px;padding:3px 5px}.exam-tables{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}.exam-tables table{width:100%;border-collapse:collapse;font-size:.89rem;text-align:left;align-self:start}.exam-tables caption{font-weight:700;text-align:left;margin-bottom:6px}.exam-tables th,.exam-tables td{padding:4px 5px;border-bottom:1px solid var(--line)}.exam-tables td{text-align:right}@media(max-width:620px){.exam-tables{grid-template-columns:1fr}}
+</style>
+
+</head>
+<body>
+<a class="skip" href="#view">跳到学习内容</a>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><span class="mark" aria-hidden="true">FA</span><div><strong>Financial Accounting</strong><small>NYU · Fall 2026</small></div></div>
+  <nav aria-label="复习导航">
+    <button data-view="study" aria-pressed="true"><span aria-hidden="true">▣</span> 开始学习</button>
+    <button data-view="plan" aria-pressed="false"><span aria-hidden="true">▤</span> 20 块计划</button>
+    <button data-view="mock" aria-pressed="false"><span aria-hidden="true">◷</span> 模拟考</button>
+    <button data-view="errors" aria-pressed="false"><span aria-hidden="true">✎</span> 错题本</button>
+  </nav>
+  <div class="sidefoot"><strong>期末考试</strong><span>2026 年 12 月 7 日</span><small>进度和笔记保存在当前浏览器</small></div>
+</aside>
+<main id="view" tabindex="-1"></main>
+</div>
+<div id="status" class="toast" role="status" hidden></div>
+<script>
+"use strict";
+
+const lessons = [
+["间接法","Indirect Method","Q5(i) · Ch. 12","从净利润调到经营现金流，逐项解释正负号。",
+ "咖啡店 Cedar 年末净利润是 100。烘焙机计提了折旧，账上费用增加，但当天没有花现金。店里卖掉旧设备确认了收益，整笔出售款进投资活动。赊销增加让应收账款上升，欠供应商的钱也比去年多。",
+ "从净利润（Net Income）出发，加回折旧（Depreciation），扣除出售收益（Gain on Sale）。经营性流动资产增加要减，经营性流动负债增加要加。",
+ "Start with net income. Add back depreciation and subtract gains on asset sales. Subtract increases in operating current assets and add increases in operating current liabilities.",
+ "Q5(i) 要逐行列调整。先判断项目类别，再用期末减期初判断余额方向。",
+ "净利润 100，折旧 20，出售收益 5，应收由 30 升到 40，存货由 40 降到 36，应付账款由 20 升到 23。填空：CFO = 100 ___ 折旧 ___ 出售收益 ___ ΔA/R ___ ΔInventory ___ ΔA/P = ___。",
+ "CFO = 100 + 20 − 5 − 10 + 4 + 3 = 112。A/R 增加代表利润中有尚未收到的钱，存货减少加回，应付增加表示有部分采购款尚未支付。\nCash flow from operations is 112. Add depreciation, remove the gain, subtract the increase in receivables, and add the inventory decrease and payable increase."],
+["直接法 · 客户、供应商与税","Direct Method","Q5(a)–(c) · Ch. 12","从权责发生数字倒推出实际收付款。",
+ "Cedar 赊卖咖啡豆，有些款还在路上。采购原材料时，库存的变化告诉你进了多少货，应付的变化告诉你付了多少钱。税费也有一部分挂在应交税款里。",
+ "客户回款（Cash Collections）= 期初 A/R + 销售 − 期末 A/R（假设无核销，全为赊销）。采购（Purchases）= COGS + 期末存货 − 期初存货。现金支付 = 期初应付款 + 本期发生额 − 期末应付款。",
+ "Adjust sales for the change in receivables. Convert cost of goods sold to purchases, then adjust purchases for the change in accounts payable. Apply the same payable rollforward to taxes.",
+ "Q5(c) 先算 Purchases，再算 cash paid to suppliers。检查 COGS 是否误当成采购额。",
+ "销售 280，A/R 30→40；COGS 100，存货 40→36，A/P 20→23；所得税费用 12，应交税 5→7。填空：客户回款 ___，采购 ___，付供应商 ___，实缴税 ___。",
+ "回款 30 + 280 − 40 = 270。采购 100 + 36 − 40 = 96。付供应商 20 + 96 − 23 = 93。实缴税 5 + 12 − 7 = 10。\nCash collected is 270. Purchases are 96, cash paid to suppliers is 93, and taxes paid are 10."],
+["实际付息、付薪与股利","Interest, Wages & Dividends Paid","Q5(d)–(f) · Ch. 12","用应付款和留存收益的期初、期末余额倒推现金。",
+ "店员已挣到的工资有部分下期才发。Cedar 同时支付银行利息，将部分利润分给股东。发给股东的钱可以从留存收益的变动追出来。",
+ "利息、薪资现金支付（Interest / Wages Paid）= 期初相关应付 + 费用 − 期末相关应付。股利宣告额（Dividends Declared）= 期初留存收益 + 净利润 − 期末留存收益。存在应付股利时，再调整该应付款算实际支付。",
+ "Use the payable rollforward for interest and wages. Use the retained earnings rollforward to infer dividends declared, then adjust dividends payable if applicable.",
+ "Q5(f) 的股利支付属于筹资活动（Financing Activities）。样卷口径下，支付利息归经营活动。",
+ "工资费用 30，应付工资 8→10。利息费用 5，期初和期末应付利息均为 0。留存收益 45→130，净利润 100，无应付股利。填空：付薪 ___，付息 ___，股利 ___，股利的现金流分类 ___。",
+ "付薪 8 + 30 − 10 = 28，付息 5，股利 45 + 100 − 130 = 15，属于筹资现金流出。\nWages paid are 28, interest paid is 5, and dividends paid are 15, a financing cash outflow."],
+["投资活动","Investing Activities","Q5(g) · Ch. 12","用净设备账户和出售损益倒推真实收款。",
+ "Cedar 添置新烘焙机，又卖掉旧烘焙机。账上同时发生了折旧、设备处置和出售收益。你要通过余额和收益找出买家实际付了多少钱。",
+ "售出设备账面价值（Book Value Sold）= 期初净 PPE + 新购 PPE − 折旧 − 期末净 PPE。出售收入（Proceeds）= 账面价值 + 出售收益，若有损失则减去损失。非经营性贷款本金的发放与收回通常归投资活动。",
+ "Roll forward net PP&E to find the book value disposed of. Add the gain (or subtract the loss) to find cash proceeds. Include the purchase and sale as investing cash flows.",
+ "Q5(g) 最容易把 gain 当作销售现金，或漏掉长期应收的新增放款。",
+ "期初净 PPE 90，期末 120，新购 70，折旧 20，收益 5。另有对外贷款 8，收回贷款本金 3。填空：售出设备账面价值 ___，收款 ___，CFI ___。",
+ "账面价值 = 90 + 70 − 20 − 120 = 20，收款 = 20 + 5 = 25，CFI = −70 + 25 − 8 + 3 = −50。\nBook value sold is 20. Cash proceeds are 25, and net investing cash outflow is 50."],
+["应收、坏账准备与回款","Receivables & Allowance","Q1(a)–(c) · Ch. 6","画两张 T-account，先算核销，再算回款。",
+ "两家餐厅欠 Cedar 货款。Cedar 先估计部分收不回来，记入坏账准备。后来确认其中一笔无法收回，才从客户账户核销。",
+ "净应收（Net Accounts Receivable）= 应收总额 − 坏账准备。核销（Write-off）借记坏账准备，贷记应收。先滚动坏账准备，再滚动应收总额。",
+ "Net receivables equal gross receivables less the allowance. Write-offs reduce both gross A/R and the allowance. Compute write-offs first, then infer collections from the gross A/R account.",
+ "Q1(b)–(c) 通常串联。写清两个期初到期末的余额公式，便于保留过程分。",
+ "应收从 240 到 280，赊销 400。坏账准备从 18 到 22，本期坏账费用 13。填空：核销 ___，回款 ___，期末净应收 ___。",
+ "核销 = 18 + 13 − 22 = 9。回款 = 240 + 400 − 9 − 280 = 351。净应收 = 280 − 22 = 258。\nWrite-offs are 9, collections are 351, and ending net receivables are 258."],
+["坏账估计与直接核销","Bad Debt & Direct Write-off","Q1(d)–(e) · Ch. 6","算坏账率，说明和行业相比能得出什么结论。",
+ "Cedar 按赊销额估计今年的坏账费用。朋友的店每当确认某笔钱收不回来时才入费用。即使同样核销两笔款，两家的费用确认也可能不同。",
+ "销售百分比法（Percentage of Sales Method）用本期赊销额乘以估计比例。直接核销法（Direct Write-off Method）在确认无法收回时确认费用。判断比例是否合理，可补看历史坏账率、客户结构和信用政策。",
+ "Under the percentage-of-sales method, estimate current bad debt expense from credit sales. Under direct write-off, expense is recorded when a specific account is written off.",
+ "Q1(d) 先算比率，再与行业比较，最后指出还需要哪些证据。",
+ "赊销 400，坏账费用 13，实际核销 9，行业平均 4%。填空：估计比例 ___，比行业 ___，直接核销法费用 ___，还应查看 ___。",
+ "13 ÷ 400 = 3.25%，比行业低 0.75 个百分点。直接核销法费用为 9。补看多年核销率和信用政策。\nThe estimate is 3.25%, below the 4% industry rate. Direct write-off expense would be 9. Historical losses and credit practices help assess reasonableness."],
+["定期盘存制、FIFO 与 LIFO","Periodic Inventory","Q2(a)–(c) · Ch. 7","先记数量和批次，再计算 COGS 与期末存货。",
+ "Cedar 先后以不同价格买咖啡豆，月末才盘点。FIFO 把较早的成本分给卖出的豆，LIFO 把较新的成本分给卖出的豆。",
+ "可供销售商品成本（Cost of Goods Available for Sale）= 期初存货 + 采购。FIFO（First-In, First-Out）下最老成本先进入 COGS。定期 LIFO（Last-In, First-Out）下期末存货保留最早成本。加权平均单位成本 = 总成本 ÷ 总数量。",
+ "Build a cost layer for each purchase. Allocate the oldest costs to COGS under FIFO and the newest period costs to COGS under periodic LIFO.",
+ "Q2(a)–(c) 先核对数量；每种方法都能用 COGS + Ending Inventory 校验。",
+ "期初 20 件 × 4，先后采购 40 件 × 5 和 20 件 × 7，卖出 50 件。填空：可供销售成本 ___，FIFO COGS ___，LIFO 期末存货 ___。",
+ "可供销售成本 80 + 200 + 140 = 420。FIFO COGS = 20 × 4 + 30 × 5 = 230。LIFO 期末 30 件 = 20 × 4 + 10 × 5 = 130。\nCost of goods available is 420. FIFO COGS is 230, and ending inventory under periodic LIFO is 130."],
+["利润与可变现净值","Net Income & Net Realizable Value","Q2(d)–(e) · Ch. 7","从销售收入算到净利润，判断期末存货是否减记。",
+ "有一批咖啡豆快到保质期，Cedar 预计只能打折卖出，还需要付一笔处理费用。它先算销售毛利和税费，再单独判断期末存货值多少钱。",
+ "毛利（Gross Profit）= 销售 − COGS。净利润（Net Income）= 税前利润 − 所得税。在题目指定成本与可变现净值孰低时，比较成本和 NRV（预计售价减去为完成及销售所需的成本）。",
+ "Subtract COGS and operating expenses to derive pretax income, then calculate tax. If instructed to apply lower of cost and NRV, compare inventory cost with estimated net proceeds.",
+ "Q2(e) 按题目指定的计量范围比较。单位金额要和单位金额比，总额要和总额比。",
+ "销售 500，COGS 230，经营费用 100，税率 25%。期末存货按题设成本 130，NRV 总额 120。填空：减记前税前利润 ___，净利润 ___，减记额 ___。",
+ "税前利润 500 − 230 − 100 = 170，税费 42.50，净利润 127.50。存货按 120 计量，减记 10。\nPretax income is 170, net income before the write-down is 127.50, and the inventory write-down is 10."],
+["筹资活动与现金勾稽","Financing & Cash Reconciliation","Q5(h)–(i) · Ch. 12","算出筹资现金流，再验算现金净变动。",
+ "Cedar 新借了一笔款，但年内也偿还了旧借款。它发行普通股收到资金，又支付股利。最后把经营、投资、筹资三张小表相加，和银行账户的现金变动核对。",
+ "偿还本金（Principal Repaid）= 期初借款 + 新借款 − 期末借款（假设无非现金变动）。现金变动（Change in Cash）= CFO + CFI + CFF。",
+ "Use the debt rollforward to distinguish new borrowings from repayments. Add financing inflows and deduct financing outflows, then reconcile total cash flows to the change in cash.",
+ "Q5(h) 单列借入与偿还。整题完成后用期初期末现金检查遗漏或符号错误。",
+ "借款 50→75，新借 40；股票发行收入 20，股利付现 15。CFO 114，CFI −45，期初现金 41。填空：还本 ___，CFF ___，期末现金 ___。",
+ "还本 = 50 + 40 − 75 = 15。CFF = 40 − 15 + 20 − 15 = 30。期末现金 = 41 + 114 − 45 + 30 = 140。\nPrincipal repayments are 15, net financing cash flow is 30, and ending cash is 140."],
+["直线折旧与产量法","Straight-Line & Units-of-Production","Q3(1)、(3) · Ch. 8","写出两种折旧计算和完整的借贷分录。",
+ "Cedar 的咖啡机可以按使用年数平均分配成本，也可以按每年磨出的咖啡量分配。无论用哪种方法，折旧分录都记录一笔费用和累计折旧。",
+ "可折旧金额（Depreciable Base）= 成本 − 残值。直线法除以使用年限，产量法除以预计总产量，再乘实际产量。分录借记折旧费用，贷记累计折旧。",
+ "Straight-line depreciation spreads the depreciable base across years. Units-of-production spreads it across units. Debit depreciation expense and credit accumulated depreciation.",
+ "Q3(1) 的分录与 Q3(3) 的期末累计余额要区分。只有第一年两者的金额才自然相等。",
+ "设备成本 500，残值 50，寿命 5 年，预计产出 900，第一年产出 220。填空：直线折旧 ___，产量法折旧 ___，直线法借方 ___，贷方 ___。",
+ "直线法 (500 − 50) ÷ 5 = 90。产量法 (500 − 50) ÷ 900 × 220 = 110。借记 Depreciation Expense 90，贷记 Accumulated Depreciation 90。\nStraight-line depreciation is 90. Units-of-production depreciation is 110. Record straight-line depreciation with a debit to expense and a credit to accumulated depreciation."],
+["双倍余额递减法","Double-Declining Balance","Q3(2) · Ch. 8","连续算两年折旧，用每年的期初账面价值作基数。",
+ "Cedar 的另一台机器在新购时效能最高，公司用加速折旧反映前期较高的成本分配。第二年的计算从第一年折旧后的余额开始。",
+ "双倍余额递减法（DDB）折旧 = 期初账面价值（Beginning Book Value）× 2 ÷ 使用年限。账面价值不得折旧到残值以下。",
+ "Apply twice the straight-line rate to beginning book value each year, limiting depreciation so the asset never falls below its residual value.",
+ "Q3(2) 最容易把原始成本重复当基数，或先从基数减残值。",
+ "原价 500，残值 50，寿命 5 年。填空：折旧率 ___，第一年折旧 ___，第二年期初账面价值 ___，第二年折旧 ___，第二年期末账面价值 ___。",
+ "折旧率 40%。第一年折旧 200，第二年期初账面价值 300。第二年折旧 120，期末账面价值 180。\nThe rate is 40%. Year 1 depreciation is 200. Year 2 starts at 300, records 120 depreciation, and ends at a book value of 180."],
+["资产处置与估计变更","Disposal & Change in Estimate","Q3(4)–(5) · Ch. 8","分开处理出售分录和以后期间的折旧。",
+ "Cedar 给一台机器重新估计寿命，同时卖掉另一台机器。寿命变更用变更日的账面价值往后算。出售当天先清掉设备成本及累计折旧，再记录实际现金与损益。",
+ "出售损益（Gain or Loss on Disposal）= 出售价 − 出售日账面价值。估计变更（Change in Estimate）采用未来适用法（Prospective Treatment），用变更日账面价值减最新残值，再除以剩余寿命。",
+ "Record disposal by removing both original cost and accumulated depreciation and recognizing the difference between proceeds and book value. Apply estimate changes prospectively.",
+ "Q3(4) 检查分录借贷合计。Q3(5) 先读变更生效日期，再判断所问期间。",
+ "设备成本 500、累计折旧 180，卖得 300。填空：账面价值 ___，损益 ___，分录 ___。另一台设备变更日账面价值 320、残值 50、剩余 6 年，变更后的年折旧 ___。",
+ "账面价值 320，损失 20。借 Cash 300、Accumulated Depreciation 180、Loss on Disposal 20，贷 Equipment 500。变更后的年折旧 (320 − 50) ÷ 6 = 45。\nThe sale creates a loss of 20. Remove the equipment and accumulated depreciation and record cash proceeds. Revised annual depreciation is 45."],
+["股票发行与回购","Stock Issuance & Repurchase","Q4(a)–(b) · Ch. 11","用面值拆分发行金额，按成本记库存股。",
+ "Cedar 增发普通股筹资，投资人支付的价格高于面值。公司后来用现金买回部分股票，已发行股数不变，流通股数减少。",
+ "发行价 × 股数记现金，面值（Par Value）× 股数记普通股，差额记资本公积（Additional Paid-in Capital, APIC）。成本法（Cost Method）下回购借记库存股（Treasury Stock）、贷记现金。",
+ "Credit common stock at par and credit APIC for proceeds above par. Under the cost method, record repurchases at cost as treasury stock, a contra-equity account.",
+ "Q4(a)–(b) 检查面值与发行价的差别；回购金额进入库存股账户。",
+ "发行 1,000 股，发行价 12，面值 1，随后每股 15 回购 200 股。填空：Cash 借记 ___，Common Stock 贷记 ___，APIC 贷记 ___，回购分录 ___。",
+ "发行借 Cash 12,000，贷 Common Stock 1,000、APIC–Common Stock 11,000。回购借 Treasury Stock 3,000，贷 Cash 3,000。\nRecord issuance at 12,000, allocating 1,000 to common stock and 11,000 to APIC. Debit treasury stock for the 3,000 repurchase cost."],
+["库存股再发行","Treasury Stock Reissuance","Q4(c)–(e) · Ch. 11","分别写高于成本与低于成本的分录，更新流通股数。",
+ "Cedar 先以高于回购成本的价格卖出部分库存股，接着低价卖出另外一批。第一次的差额增加 APIC–Treasury Stock，第二次的不足额先从已累积的同类 APIC 扣除。",
+ "库存股以原回购成本转出。高于成本差额贷记 APIC–Treasury Stock，低于成本差额先借记该账户，不足时借记留存收益（Retained Earnings）。流通股数 = 已发行股数 − 库存股数。",
+ "Remove treasury shares at cost. Credit APIC–Treasury Stock for amounts above cost, or debit available APIC–Treasury Stock for a shortfall before charging retained earnings.",
+ "Q4(c)–(e) 用原回购成本转出 Treasury Stock。高卖低卖差额都不进净利润。",
+ "已发行 1,000 股，回购 200 股，每股成本 15。先以 18 再发行 120 股，再以 14 再发行 30 股。填空：两笔分录 ___，期末库存股 ___ 股，流通股 ___ 股，APIC–TS 余额 ___。",
+ "第一次借 Cash 2,160，贷 Treasury Stock 1,800、APIC–TS 360。第二次借 Cash 420、APIC–TS 30，贷 Treasury Stock 450。期末库存股 50 股，流通股 950 股，APIC–TS 330。\nReissue the shares at their original cost in the treasury stock account. Ending treasury shares are 50, outstanding shares are 950, and APIC–TS is 330."]
+];
+
+const finalSteps = [
+  ["模拟考前半","Mock Exam · First Half","Q5 + 1 道选答","从 Q5 和最有把握的选答开始。按样卷要求写出计算与分录。","mock"],
+  ["模拟考后半","Mock Exam · Second Half","2 道选答","继续同一场模拟考，做完另外两道选答。到 120 分钟停笔。","mock"],
+  ["批改与错题整理","Grading & Error Log","模拟卷复盘","核对答案与分值，每小问评 0–3 掌握分。把最需要重做的错题记下来。","mock"],
+  ["闭卷重做","Closed-book Retest","Q5 + 选答","先闭卷重做一道 Q5 错题，再重做一道选答错题。对照第一次的错误。","errors"],
+  ["确定选答顺序","Choose Optional Questions","Q1–Q4 四选三","根据得分与耗时定主攻三题。用英文列出备选题的解题框架。","plan"],
+  ["考前一页速查表","One-page Review Sheet","错题本","整理做错和漏掉的点。合上页面，复述最容易混淆的三条规则。","cheat"]
+];
+
+const days = [
+  ["11/30","周一",3], ["12/1","周二",3], ["12/2","周三",3],
+  ["12/3","周四",3], ["12/4","周五 · 返程",2], ["12/5","周六",3], ["12/6","周日",3]
+];
+
+const quizBank = [
+  [0,"应收账款从 20 增至 29，间接法应如何调整？",["加 9","减 9","减 29","加 20"],1,"应收增加表示部分已确认收入未收现。"],
+  [1,"COGS 120，存货从 30 到 45，应付从 17 到 22。付供应商多少？",["110","120","130","140"],2,"采购 135，应付增加 5，实际支付 130。"],
+  [2,"题库沿用样卷的分类：支付现金股利属于经营活动。",["True","False"],1,"支付股利属于筹资活动。"],
+  [3,"设备账面价值 24，卖出确认损失 4。投资现金流入是多少？",["4","20","24","28"],1,"出售收入 = 账面价值 − 处置损失。"],
+  [4,"用备抵法核销坏账时，核销当下的净应收保持不变。",["True","False"],0,"Gross A/R 和 Allowance 同额减少。"],
+  [6,"物价上升时，同一组交易下定期 FIFO 通常有较高的期末存货。",["True","False"],0,"FIFO 期末存货保留较新、较贵的批次。"],
+  [8,"CFO 90，CFI −55，CFF 15。期初现金 40。期末现金是多少？",["50","75","90","105"],2,"现金净增 50，期末现金为 90。"],
+  [9,"产量法折旧应随当期实际产量变化。",["True","False"],0,"每单位折旧额乘当期产量。"],
+  [10,"成本 250，寿命 5 年，残值 25。DDB 第二年折旧是多少？",["54","60","90","100"],1,"第一年折旧 100，第二年以期初账面价值 150 × 40%。"],
+  [13,"库存股账面成本 5,000，后来卖得 5,600。差额应贷记哪里？",["Common Stock","Retained Earnings","Gain on Sale","APIC–Treasury Stock"],3,"成本法下高于成本的部分计入 APIC–Treasury Stock。"]
+];
+
+const mockExam = [
+  ["Accounts Receivable","应收账款",
+  "Rowan’s beginning and ending gross receivables were $320 and $365. Its beginning and ending allowance for doubtful accounts had credit balances of $25 and $30. Credit sales were $600, and bad debt expense was $24. Assume there were no recoveries and all sales were on credit. The industry estimates bad debt at 5% of credit sales.",
+  [
+    [5,"Compute ending gross and net accounts receivable.","期末总额 365，净额 365 − 30 = 335。 Ending gross and net A/R are 365 and 335."],
+    [5,"Compute write-offs and show the entry.","核销 25 + 24 − 30 = 19。 Dr Allowance for Doubtful Accounts 19; Cr Accounts Receivable 19."],
+    [5,"Compute cash collected from customers.","回款 320 + 600 − 19 − 365 = 536。 Cash collected from customers was 536."],
+    [6,"Calculate Rowan’s bad debt rate. Compare with the industry and state one limitation.","24 ÷ 600 = 4%，低于行业 1 个百分点。仅凭一个期间的比率无法判断是否合理。 The rate is 4%, one percentage point below the industry. Compare historical losses or customer credit profiles before drawing a conclusion."],
+    [4,"Compute bad debt expense under direct write-off.","直接核销法下费用等于核销额 19。 Expense under direct write-off would be 19."]
+  ]],
+  ["Inventory","存货",
+  "Rowan uses a periodic system. It began with 25 units at $8 each and bought 45 units at $10 and 30 units at $14. It sold 65 units at $25 each. Operating expenses were $300, and the tax rate is 25%. For part e only, apply lower of cost and NRV to total ending inventory.",
+  [
+    [5,"Compute the number and total cost of goods available for sale.","数量 25 + 45 + 30 = 100，成本 200 + 450 + 420 = 1,070。 Goods available were 100 units costing 1,070."],
+    [5,"Compute FIFO cost of goods sold.","FIFO COGS = 25 × 8 + 40 × 10 = 600. 最先取得的 65 件成本计入 COGS。"],
+    [5,"Compute LIFO ending inventory.","LIFO 期末 35 件按较早成本计量，25 × 8 + 10 × 10 = 300。 Periodic LIFO ending inventory was 300."],
+    [6,"Compute net income using FIFO.","收入 65 × 25 = 1,625，税前 1,625 − 600 − 300 = 725，税后 725 × 75% = 543.75。 FIFO net income was 543.75."],
+    [4,"If total NRV is $280, compute the adjustment to the LIFO inventory from part c.","成本 300 大于 NRV 280，减记 20。 Write inventory down by 20, to 280."]
+  ]],
+  ["Long-Term Assets","长期资产",
+  "Rowan bought equipment for $900 on January 1, 2026. Its estimated life was six years, its residual value was $90, and total expected output was 1,800 units. Treat each part as an independent scenario.",
+  [
+    [5,"Prepare the first-year straight-line depreciation entry.","(900 − 90) ÷ 6 = 135。 Dr Depreciation Expense 135; Cr Accumulated Depreciation 135."],
+    [5,"Find end-of-year-two book value under double-declining balance.","折旧率 1/3。首年折旧 300，次年折旧 200。 Ending book value after year two is 400."],
+    [5,"Find year-one units-of-production depreciation if 340 units were produced.","产量法折旧 (900 − 90) ÷ 1,800 × 340 = 153。 Units-of-production depreciation is 153."],
+    [6,"Record a $590 cash sale at the end of year three after three years of straight-line depreciation.","累计折旧 405，账面价值 495，收益 95。 Dr Cash 590; Dr Accumulated Depreciation 405; Cr Equipment 900; Cr Gain on Sale 95."],
+    [4,"At the start of year three the estimated remaining life changes to three years, with residual value unchanged. Find revised annual straight-line depreciation.","用变更日账面价值 630。 (630 − 90) ÷ 3 = 180. Revised annual depreciation is 180 from year three onward."]
+  ]],
+  ["Stockholders’ Equity","股东权益",
+  "Rowan begins with 10,000 common shares issued and outstanding, $2 par value, APIC–Common Stock of $50,000, retained earnings of $100,000, and no treasury shares. It issues another 2,000 shares at $8, repurchases 1,000 shares at $10, reissues 600 at $13, then reissues 300 at $9. Use the cost method. Retained earnings do not change during the year.",
+  [
+    [5,"Record the new common stock issuance.","借现金 16,000，贷普通股 4,000 和 APIC 12,000。 Dr Cash 16,000; Cr Common Stock 4,000; Cr APIC–Common 12,000."],
+    [5,"Record the repurchase.","按成本借库存股 10,000，贷现金 10,000。 Dr Treasury Stock 10,000; Cr Cash 10,000."],
+    [5,"Record the first treasury stock reissuance.","借现金 7,800，贷库存股 6,000、APIC–TS 1,800。 Dr Cash 7,800; Cr Treasury Stock 6,000; Cr APIC–Treasury Stock 1,800."],
+    [5,"Record the second treasury stock reissuance.","借现金 2,700、APIC–TS 300，贷库存股 3,000。 Dr Cash 2,700; Dr APIC–Treasury Stock 300; Cr Treasury Stock 3,000."],
+    [5,"Prepare the ending equity section and give shares outstanding.","Common Stock 24,000；APIC–Common 62,000；APIC–TS 1,500；Retained Earnings 100,000；Treasury Stock (1,000)；Total 186,500。 Outstanding shares are 12,000 − 100 = 11,900."]
+  ]],
+  ["Statement of Cash Flows","现金流量表 · 必答",
+  "Use the financial information below. All sales are on credit. There were no write-offs, no noncash financing transactions, and no other working capital changes. Equipment purchases were $82 cash. New long-term borrowings were $50 cash. Other operating expense, interest, and tax were fully paid. The change in common stock represents cash issued; there were no repurchases. Retained earnings changed only through income and cash dividends. All amounts are in dollars.",
+  [
+    [3,"Compute customer collections and cash paid to suppliers.","现金回款 25 + 295 − 32 = 288。采购 120 + 40 − 45 = 115，支付供应商 24 + 115 − 28 = 111。 Customer collections were 288 and cash paid to suppliers was 111."],
+    [3,"Compute wages, interest, and taxes paid.","付薪 6 + 31 − 9 = 28，付息 8，缴税 12。 Wages, interest, and taxes paid were 28, 8, and 12."],
+    [3,"Compute cash dividends and principal repayment.","现金股利 55 + 90 − 127 = 18，还本 60 + 50 − 86 = 24。 Dividends were 18 and principal repayments were 24."],
+    [5,"Compute cash flows from investing activities. Show the equipment sale calculation.","出售账面价值 110 + 82 − 24 − 132 = 36，售价 36 + 8 = 44。 CFI = 44 − 82 = −38, a net investing outflow."],
+    [4,"Compute cash flows from financing activities.","新借 50，偿还 24，发股 22，付股利 18。 CFF = 50 − 24 + 22 − 18 = 30."],
+    [7,"Prepare the indirect-method operating section and reconcile ending cash.","CFO = 90 + 24 − 8 − 7 + 5 + 4 + 3 = 111。现金净增 111 − 38 + 30 = 103，期末 55 + 103 = 158。 Net operating cash inflow is 111 and ending cash reconciles to 158."]
+  ]]
+];
+
+const mockBalance = [
+ ["Cash",55,158],["Accounts Receivable",25,32],["Inventory",45,40],["Equipment, Net",110,132],
+ ["Accounts Payable",24,28],["Wages Payable",6,9],["Long-Term Notes Payable",60,86],
+ ["Common Stock",90,112],["Retained Earnings",55,127]
+];
+const mockIncome = [
+ ["Sales Revenue",295],["Cost of Goods Sold",120],["Wages Expense",31],
+ ["Other Operating Expense",18],["Depreciation Expense",24],["Interest Expense",8],
+ ["Tax Expense",12],["Gain on Sale of Equipment",8],["Net Income",90]
+];
+
+const courseFiles = {
+  "Ch. 6":"Lec05_chap6_online", "Ch. 7":"Lec06_chap7_online",
+  "Ch. 8":"Lec07_chap8_online", "Ch. 11":"Lec10_chap11_online",
+  "Ch. 12":"Lec11_chap12_online"
+};
+
+"use strict";
+
+const storageKey = "nyu-fa-final-fall26-v1";
+const blankState = {done: [], drafts: {}, ratings: {}, notes: [], exam: {}, examScores: {}, selected: [], order: "", deadline: null, submitted: false};
+let storageOK = true;
+let state;
+try {
+  state = {...blankState, ...JSON.parse(localStorage.getItem(storageKey) || "{}")};
+} catch {
+  state = {...blankState};
+  storageOK = false;
+}
+const units = [...lessons, ...finalSteps];
+const nextIndex = () => units.findIndex((_, index) => !state.done.includes(index));
+let active = nextIndex();
+let view = "study";
+let toastTimer;
+const root = document.querySelector("#view");
+const toast = document.querySelector("#status");
+
+function save() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(state));
+    storageOK = true;
+  } catch {
+    storageOK = false;
+  }
+}
+
+function message(text) {
+  toast.textContent = storageOK ? text : text + " · 浏览器目前无法存储进度";
+  toast.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { toast.hidden = true; }, 4000);
+}
+
+function esc(value) {
+  return String(value ?? "").replace(/[&<>"']/g, character => ({
+    "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
+  })[character]);
+}
+
+function minutes(index) {
+  if (index >= 12 && index <= 13 || index >= 17) return 40;
+  if (index === 14 || index === 15) return 60;
+  return 50;
+}
+
+function dateFor(index) {
+  let count = 0;
+  for (const day of days) {
+    count += day[2];
+    if (index < count) return day[0];
+  }
+  return "";
+}
+
+function header(title, subtitle) {
+  return `<header class="top"><div><p class="eyebrow">NYU FINANCIAL ACCOUNTING</p><h1>${title}</h1><p class="sub">${subtitle}</p></div></header>`;
+}
+
+function progressCard() {
+  return `<section class="card"><h2>学习进度</h2><div class="count">${state.done.length} / 20</div>
+    <progress class="progress" aria-label="已完成学习块" max="20" value="${state.done.length}"></progress>
+    <button type="button" class="btn alt" data-view="plan">查看完整计划</button></section>`;
+}
+
+function quiz(index, id) {
+  const [,question, options] = quizBank[index];
+  const field = i => `<label><input type="radio" name="choice" value="${i}" required> ${esc(options[i])}</label>`;
+  return `<form data-quiz="${index}" class="check-form"><fieldset class="checkset"><legend>${esc(question)}</legend>${options.map((_, i) => field(i)).join("")}</fieldset>
+   <div class="row"><button class="btn alt">检查答案</button><button type="button" class="btn alt" data-quiz-note="${index}" hidden>记入错题本</button></div>
+   <p id="${id}" class="response" role="status" hidden></p></form>`;
+}
+
+function studyView() {
+  if (nextIndex() === -1 && active === -1) {
+    return header("复习完成","20 个学习块均已标记完成。") + `<div class="row"><button class="btn" data-view="errors">复看错题</button><button class="btn alt" data-view="plan">查看计划</button></div>`;
+  }
+  const [title, english, ref, goal] = units[active];
+  const complete = state.done.includes(active);
+  const hasLesson = active < lessons.length;
+  const quizIndex = quizBank.findIndex(item => item[0] === active);
+  let material = "";
+  if (hasLesson) {
+    const [, , , , story, rule, englishRule, exam, prompt, answer] = lessons[active];
+    material = `<section class="card"><h2>跟着故事学</h2><p class="story">${esc(story)}</p><p class="formula">${esc(rule)}</p>
+    <p lang="en">${esc(englishRule)}</p><div class="exam"><strong>样卷考点 · ${esc(ref.split(" · ")[0])}</strong><div>${esc(exam)}</div></div></section>
+    <section class="card" id="practice"><h2>闭卷默写</h2><p class="practice">${esc(prompt)}</p>
+    <label class="field">我的作答 <textarea data-draft="${active}" placeholder="在这里写公式、计算过程或分录">${esc(state.drafts[active])}</textarea></label>
+    <details><summary>展开中英文参考答案</summary><p class="answer">${esc(answer)}</p>
+    <div class="row"><label>掌握分 <select data-rating="${active}" aria-label="本块掌握分"><option value="">未评分</option>${["0 · 未答","1 · 思路待修正","2 · 有小错或遗漏","3 · 正确且完整"].map((label, index) => `<option value="${index}" ${Number(state.ratings[active]) === index ? "selected" : ""}>${label}</option>`).join("")}</select></label>
+    <button class="btn alt" data-error-lesson="${active}">记录错点</button></div></details></section>
+    ${quizIndex >= 0 ? `<section class="card"><h2>情境快测</h2>${quiz(quizIndex, "study-quiz")}</section>` : ""}`;
+  } else {
+    const target = finalSteps[active - lessons.length][4];
+    const targetLabel = {mock:"打开模拟考",errors:"打开错题本",plan:"查看计划",cheat:"打开考前速查表"}[target];
+    const selectOrder = active === 18 ? `<label class="field">我的选答顺序和备选题<textarea data-order placeholder="例如，先做 Q2，再做 Q1、Q4。Q3 备选。">${esc(state.order)}</textarea></label>` : "";
+    material = `<section class="card"><h2>本块要做什么</h2><p>${esc(goal)}</p>${selectOrder}<button class="btn alt" data-view="${target}">${targetLabel}</button></section>`;
+  }
+  const continueIndex = nextIndex();
+  return header("期末复习","12 月 7 日考试 · Q5 必答，Q1–Q4 四选三") +
+  `<section class="hero"><p class="eyebrow">${active === continueIndex ? "现在只做这一块" : "当前学习块"} · 第 ${active + 1} / 20 块 · ${minutes(active)} 分钟</p>
+    <h2>${esc(title)}</h2><p class="en" lang="en">${esc(english)}</p><p class="goal">${esc(goal)}</p>
+    <div class="row">${hasLesson ? '<button class="btn" data-jump="practice">开始默写</button>' : ""}
+    <button class="btn ${hasLesson ? "alt" : ""}" data-done="${active}">${complete ? "标记未完成" : "标记完成"}</button>
+    ${continueIndex >= 0 && active !== continueIndex ? '<button class="btn alt" data-resume>继续下一块</button>' : ""}</div></section>
+  <div class="layout"><div class="stack">${material}</div><aside class="stack rail">${progressCard()}
+  <section class="card"><h2>本块资料</h2><p><span class="tag">${esc(ref)}</span></p><p class="muted small">计划日期 ${dateFor(active)} · 建议 ${minutes(active)} 分钟</p>
+    ${hasLesson ? `<p class="muted small">${courseFiles[ref.split(" · ")[1]]}<br>Fall 2026 Sample Final Exam</p>` : ""}</section></aside></div>`;
+}
+
+function planView() {
+  let index = 0;
+  const schedule = days.map(([date, weekday, count]) => {
+    const rows = units.slice(index, index + count).map(([title, english], offset) => {
+      const i = index + offset;
+      return `<div class="task"><div><button data-lesson="${i}">${i + 1}. ${esc(title)}</button><small lang="en">${esc(english)} · ${minutes(i)} 分钟</small></div>
+      <label><input type="checkbox" data-plan-done="${i}" aria-label="${esc(title)}已完成" ${state.done.includes(i) ? "checked" : ""}> 完成</label></div>`;
+    }).join("");
+    const total = Array.from({length:count}, (_, offset) => minutes(index + offset)).reduce((sum, value) => sum + value, 0);
+    index += count;
+    return `<section class="card day"><div class="row between"><h2>${date} ${weekday}</h2><span class="tag">${total} 分钟</span></div>${rows}</section>`;
+  }).join("");
+  return header("20 块计划","点开任意一块就能学习，也可以在这里直接更新完成状态。") +
+    `<div class="layout"><div class="schedule">${schedule}</div><aside class="rail stack">${progressCard()}</aside></div>`;
+}
+
+function examTable(title, columns, records) {
+  return `<table><caption>${title}</caption><thead><tr>${columns.map(column => `<th scope="col">${column}</th>`).join("")}</tr></thead>
+  <tbody>${records.map(([key, ...values]) => `<tr><th scope="row">${key}</th>${values.map(value => `<td>${value}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+}
+
+function timeLabel() {
+  if (!state.deadline) return "120:00";
+  const seconds = Math.max(0, Math.ceil((state.deadline - Date.now()) / 1000));
+  return `${String(Math.floor(seconds / 60)).padStart(2, "0")}:${String(seconds % 60).padStart(2, "0")}`;
+}
+
+function mockView() {
+  const selected = state.selected;
+  const choices = mockExam.slice(0, 4).map(([en], index) =>
+    `<label><input type="checkbox" data-select-exam="${index}" ${selected.includes(index) ? "checked" : ""} ${state.deadline || state.submitted ? "disabled" : ""}> Q${index + 1} ${en}</label>`).join("");
+  let score = 0;
+  let count = 0;
+  const problems = mockExam.map(([en, zh, background, parts], index) => {
+    if (index < 4 && !selected.includes(index)) return "";
+    const prompts = parts.map(([points, question, answer], part) => {
+      const key = `${index}-${part}`;
+      const letter = String.fromCharCode(97 + part);
+      const mark = state.examScores[key];
+      if (mark !== undefined && mark !== "") { score += Number(mark); count += 1; }
+      return `<section class="exam-part"><label class="field"><span lang="en">${letter}. ${esc(question)} <span class="tag">${points} 分</span></span>
+        <textarea data-exam="${key}" ${state.submitted ? "readonly" : ""} placeholder="写下计算、分录和判断">${esc(state.exam[key])}</textarea></label>
+        ${state.submitted ? `<details><summary>参考答案与自评</summary><p class="answer">${esc(answer)}</p>
+        <div class="row"><label>得分 <input type="number" data-score="${key}" min="0" max="${points}" step="0.5" value="${esc(mark)}" aria-label="Q${index+1} ${letter} 考试得分"> / ${points}</label>
+        <button class="btn alt" data-error-exam="${key}">记入错题本</button></div></details>` : ""}</section>`;
+    }).join("");
+    return `<article class="card"><p class="eyebrow">Q${index + 1} · ${esc(zh)} · 25 分</p><h2 lang="en">${esc(en)}</h2><p lang="en">${esc(background)}</p>
+    ${index === 4 ? `<div class="exam-tables">${examTable("Comparative Balance Sheets",["Account","Beginning","Ending"],mockBalance)}
+    ${examTable("Income Statement",["Account","Amount"],mockIncome)}</div>` : ""}${prompts}</article>`;
+  });
+  const bonus = state.submitted ? `<section class="card"><h2>额外练习</h2><p class="muted">情境选择题和 True/False，不计模拟卷分数。</p><div class="stack">
+    ${quizBank.map((_, index) => `<div class="exam-part">${quiz(index, "extra-" + index)}</div>`).join("")}</div></section>` : "";
+  return header("期末模拟考","120 分钟 · 100 分 · 英文题干 · Q5 必答") +
+  `<div class="stack"><section class="card"><div class="row between"><h2>选择三道选答题</h2><span class="clock" id="clock">${state.submitted ? "已交卷" : timeLabel()}</span></div>
+    <fieldset class="checkset"><legend class="muted">已选 ${selected.length} / 3 · Q5 自动加入</legend>${choices}</fieldset>
+    <div class="row">${state.deadline || state.submitted ? "" : '<button class="btn" data-start-exam ' + (selected.length !== 3 ? "disabled" : "") + '>开始计时</button>'}
+    ${state.submitted ? `<strong>自评合计 <span id="exam-total">${count ? score : "尚未评分"}</span> / 100</strong>` : '<button class="btn alt" data-submit-exam ' + (selected.length !== 3 ? "disabled" : "") + '>交卷并解锁答案</button>'}</div></section>
+    ${selected.length === 3 ? [problems[4], ...problems.slice(0,4)].join("") : ""}
+    ${bonus}</div>`;
+}
+
+function errorView() {
+  const items = state.notes.map(note => `<li><strong>${esc(note.topic)}</strong><p class="error-text">${esc(note.mistake)}</p><p>${esc(note.rule)}</p>
+    <div class="row"><button class="btn alt" data-retest="${esc(note.id)}">${note.retested ? "取消重做标记" : "标记已重做"}</button>
+    <button class="btn alt danger" data-delete-note="${esc(note.id)}">撤销记录</button>${note.retested ? '<span class="tag">已重做</span>' : ""}</div></li>`).join("");
+  return header("错题本","记录你第一步错在哪里，考前再按正确规则重做。") +
+  `<div class="stack"><section class="card">
+    <form class="fields" id="note-form"><label class="field">题目或知识点<input required name="topic" maxlength="100"></label>
+    <label class="field">我怎么写错了<textarea required name="mistake" maxlength="360"></textarea></label>
+    <label class="field">正确规则或下次第一步<textarea required name="rule" maxlength="360"></textarea></label>
+    <div class="row"><button class="btn">保存错题</button><button type="button" class="btn alt" data-view="cheat">考前一页速查表</button></div></form></section>
+    <section class="card"><h2>已记录 ${state.notes.length} 条</h2>${items ? `<ul class="errors">${items}</ul>` : '<p class="muted">练习后，可以从参考答案下方一键带入题目和作答。</p>'}</section></div>`;
+}
+
+function cheatView() {
+  const ordered = [...state.notes].sort((a,b) => Number(/Q5|现金流|间接法|直接法/.test(b.topic)) - Number(/Q5|现金流|间接法|直接法/.test(a.topic)));
+  const items = ordered.map(note => `<li><strong>${esc(note.topic)}</strong><p class="error-text">${esc(note.mistake)}</p><p>${esc(note.rule)}</p></li>`).join("");
+  return header("考前速查表","12 月 6 日 · 红字标出你写错或漏掉的地方。") +
+    `<section class="card cheat"><h2>Financial Accounting · 12/7</h2>
+    ${items ? `<ul class="errors">${items}</ul>` : '<p>错题本里有记录以后，这里会自动生成你的速查表。</p>'}
+    ${state.order ? `<p><strong>选答顺序</strong> ${esc(state.order)}</p>` : ""}
+    <div class="no-print row actionbar"><button class="btn" data-print ${items ? "" : "disabled"}>打印或存为 PDF</button><button class="btn alt" data-view="errors">回错题本</button></div>
+    </section>`;
+}
+
+const renderers = {study:studyView, plan:planView, mock:mockView, errors:errorView, cheat:cheatView};
+
+function render(focus = false) {
+  root.innerHTML = renderers[view]();
+  document.querySelectorAll("nav [data-view]").forEach(button => {
+    const selected = button.dataset.view === view || view === "cheat" && button.dataset.view === "errors";
+    button.setAttribute("aria-pressed", String(selected));
+  });
+  if (focus) {
+    root.focus({preventScroll:true});
+    window.scrollTo(0, 0);
+  }
+}
+
+function navigate(destination) {
+  view = destination;
+  render(true);
+}
+
+function toggleDone(index) {
+  if (state.done.includes(index)) state.done = state.done.filter(item => item !== index);
+  else state.done.push(index);
+  save();
+  render();
+  message(state.done.includes(index) ? "已标记完成" : "已标记未完成");
+}
+
+function startNote(topic, mistake, rule) {
+  navigate("errors");
+  const form = document.querySelector("#note-form");
+  form.elements.topic.value = topic;
+  form.elements.mistake.value = mistake;
+  form.elements.rule.value = rule;
+  form.elements.mistake.focus();
+}
+
+function submitExam() {
+  state.submitted = true;
+  save();
+  render(true);
+  message("已交卷，可以查看参考答案");
+}
+
+document.addEventListener("click", event => {
+  const button = event.target.closest("button");
+  if (!button) return;
+  const data = button.dataset;
+  if (data.view) navigate(data.view);
+  if (data.lesson !== undefined) { active = Number(data.lesson); navigate("study"); }
+  if (data.resume !== undefined) { active = nextIndex(); navigate("study"); }
+  if (data.jump) {
+    const section = document.getElementById(data.jump);
+    section?.scrollIntoView({block:"start"});
+    section?.querySelector("textarea")?.focus({preventScroll:true});
+  }
+  if (data.done !== undefined) toggleDone(Number(data.done));
+  if (data.errorLesson !== undefined) {
+    const index = Number(data.errorLesson);
+    startNote(lessons[index][0] + " · " + lessons[index][2], state.drafts[index] || "", "");
+  }
+  if (data.quizNote !== undefined) {
+    const [index, question, options, correct, explanation] = quizBank[Number(data.quizNote)];
+    const choice = button.form.dataset.checkedChoice;
+    startNote(lessons[index][0], question + "\n我选了 " + options[Number(choice)], options[correct] + "。 " + explanation);
+  }
+  if (data.errorExam) {
+    const [index, part] = data.errorExam.split("-").map(Number);
+    startNote(`模拟 Q${index + 1}(${String.fromCharCode(97 + part)}) · ${mockExam[index][1]}`, state.exam[data.errorExam] || "", "");
+  }
+  if (data.retest) {
+    const note = state.notes.find(item => item.id === data.retest);
+    note.retested = !note.retested;
+    save();
+    render();
+  }
+  if (data.deleteNote) {
+    if (!window.confirm("从错题本移除这条记录？")) return;
+    state.notes = state.notes.filter(item => item.id !== data.deleteNote);
+    save();
+    render();
+    message("已移除错题");
+  }
+  if (data.print !== undefined) window.print();
+  if (data.startExam !== undefined && state.selected.length === 3 && !state.deadline) {
+    state.deadline = Date.now() + 120 * 60 * 1000;
+    save();
+    render();
+  }
+  if (data.submitExam !== undefined && state.selected.length === 3 && window.confirm("交卷后会显示参考答案。确认交卷？")) submitExam();
+});
+
+document.addEventListener("input", event => {
+  const element = event.target;
+  const data = element.dataset;
+  if (data.draft !== undefined) state.drafts[data.draft] = element.value;
+  else if (data.exam) state.exam[data.exam] = element.value;
+  else if (data.order !== undefined) state.order = element.value;
+  else if (data.score && (element.value === "" || element.validity.valid)) {
+    state.examScores[data.score] = element.value;
+    const scores = Object.values(state.examScores).filter(value => value !== "");
+    document.getElementById("exam-total").textContent = scores.length ? scores.reduce((sum,value) => sum + Number(value),0) : "尚未评分";
+  } else return;
+  save();
+});
+
+document.addEventListener("change", event => {
+  const element = event.target;
+  const data = element.dataset;
+  if (data.planDone !== undefined) {
+    const index = Number(data.planDone);
+    toggleDone(index);
+    document.querySelector(`[data-plan-done="${index}"]`)?.focus({preventScroll:true});
+  }
+  if (data.rating !== undefined) { state.ratings[data.rating] = element.value === "" ? undefined : Number(element.value); save(); }
+  if (data.selectExam !== undefined) {
+    const index = Number(data.selectExam);
+    if (element.checked && state.selected.length === 3) {
+      element.checked = false;
+      message("最多选择三道选答题");
+      return;
+    }
+    state.selected = element.checked ? [...state.selected, index] : state.selected.filter(item => item !== index);
+    save();
+    render();
+    document.querySelector(`[data-select-exam="${index}"]`)?.focus({preventScroll:true});
+  }
+});
+
+document.addEventListener("submit", event => {
+  const form = event.target;
+  if (!form.matches("#note-form, [data-quiz]")) return;
+  event.preventDefault();
+  const fields = new FormData(form);
+  if (form.id === "note-form") {
+    const topic = fields.get("topic").trim();
+    const mistake = fields.get("mistake").trim();
+    const rule = fields.get("rule").trim();
+    if (!topic || !mistake || !rule) { message("请填写题目、错点和正确规则"); return; }
+    const existing = state.notes.find(note => note.topic === topic && note.mistake === mistake);
+    if (existing) Object.assign(existing, {rule, retested:false});
+    else state.notes.unshift({id:crypto.randomUUID?.() || String(Date.now()), topic, mistake, rule, retested:false});
+    save();
+    render();
+    message("已保存到错题本");
+  } else {
+    const [, , options, correct, explanation] = quizBank[Number(form.dataset.quiz)];
+    const choice = Number(fields.get("choice"));
+    form.dataset.checkedChoice = String(choice);
+    const feedback = form.querySelector(".response");
+    feedback.textContent = (choice === correct ? "答对了。" : "正确答案是 " + options[correct] + "。") + explanation;
+    feedback.hidden = false;
+    feedback.classList.toggle("wrong", choice !== correct);
+    form.querySelector("[data-quiz-note]").hidden = choice === correct;
+  }
+});
+
+function tick() {
+  if (!state.deadline || state.submitted) return;
+  if (Date.now() >= state.deadline) {
+    state.submitted = true;
+    save();
+    if (view === "mock") render();
+    message("120 分钟已到，模拟卷已交卷");
+    return;
+  }
+  const clock = document.getElementById("clock");
+  if (clock) clock.textContent = timeLabel();
+}
+
+render();
+tick();
+setInterval(tick, 1000);
+
+</script>
+</body>
+</html>
